@@ -79,3 +79,32 @@ flac2opus() {
     fi
     echo -e "\n$(tput bold)Done!$(tput sgr0)"
 }
+#
+#
+# Backup (non ideal way)
+backup() {
+    EXT_HDD="/run/media/sunny/SunDATA_1"
+
+    HOME_DEST="${EXT_HDD}/backup/landau/"
+    HOME_EXCLUDE_FILE="${HOME}/.config/backup-exclude-list"
+
+    IMG_SOURCE="${HOME}/imgs/"
+    IMG_DEST="${EXT_HDD}/photos/"
+
+    MUSIC_SOURCE="${HOME}/music"
+    MUSIC_DEST="${EXT_HDD}/music/new/"
+
+
+    pushd ~
+    rsync -aP --delete --exclude-from=${HOME_EXCLUDE_FILE} * .* ${HOME_DEST}
+    popd
+
+    pushd ${IMG_SOURCE}
+    rsync -aP --delete * ${IMG_DEST}
+    popd
+
+    pushd ${MUSIC_SOURCE}
+    rsync -aP --delete * ${MUSIC_DEST}
+    popd
+}
+

@@ -7,11 +7,12 @@ set $term footclient
 
 # Terminal applications
 set $floaterm footclient --app-id=floaterm -o colors-dark.background=222222 -W 90x24
+set $vimwiki  footclient --app-id=vimwiki  -o colors-dark.background=222222 -W 120x24 nvim -c VimwikiIndex
 set $yazi     footclient --app-id=yazi    --title="File Manager"             yazi
 set $btop     footclient --app-id=btop    --title="System Monitor" -W 150x40 btop
 set $bluetui  footclient --app-id=bluetui --title="Bluetooth"      -W 80x24  bluetui
 set $rmpc     footclient --app-id=rmpc    --title="Music Player"   -W 130x40 rmpc
-set $pamixer  footclient --app-id=pamixer --title="Volume Mixer"   -W 90x24  ncpamixer
+set $pamixer  footclient --app-id=pamixer --title="Volume Mixer"   -W 120x24 pulsemixer
 
 # Applications
 bindsym {
@@ -29,6 +30,7 @@ bindsym {
     $mod+Shift+b      exec $bluetui          # bluetooth control
     $mod+Shift+t      exec $btop             # system monitor
     $mod+Shift+m      exec $rmpc             # music player
+    $mod+Shift+n      exec $vimwiki          # music player
     $mod+Shift+Return exec $floaterm         # network manager
 }
 

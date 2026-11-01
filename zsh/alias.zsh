@@ -50,19 +50,6 @@ alias mount-marcos='sshfs marcos: ~/remote/marcos'
 alias unmount-mauro='fusermount3 -u ~/remote/mauro'
 alias unmount-marcos='fusermount3 -u ~/remote/marcos'
 
-# Backup (non ideal way)
-# alias backup="rsync -aP --delete * .* --exclude 'video' --exclude '.conda' --exclude '.cache' --exclude '.local/share/Steam' --exclude 'music' --exclude '.local/share/Trash' --exclude 'downloads/torrents/' /run/media/sunny/SunDATA_1/backup/landau/"
-# alias backup="rsync -aP --delete --exclude-from=${HOME}/.config/backup-exclude-list ${HOME}/* ${HOME}/.* /run/media/sunny/SunDATA_1/backup/landau/"
-
-backup() {
-    DEST="/run/media/sunny/SunDATA_1/backup/landau/"
-    EXCLUDE_FILE="${HOME}/.config/backup-exclude-list"
-
-    pushd ~
-    rsync -aP --delete --exclude-from=${EXCLUDE_FILE} * .* ${DEST}
-    popd
-}
-
 # Cast from android device
 #   require 'scrcpy'
 #   USB debugging necessary

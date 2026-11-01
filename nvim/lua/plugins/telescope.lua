@@ -23,7 +23,10 @@ return {
                     ".fls$",
                     ".log$",
                     ".fdb_latexmk$",
-                    ".gz$"
+                    ".gz$",
+                    ".png",
+                    ".jpg",
+                    ".jpeg"
                 }
             },
             extensions = {

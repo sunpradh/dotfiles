@@ -55,7 +55,7 @@
             "tooltip": true,
             "tooltip-format": "[{player}] {dynamic}",
             "dynamic-len": 60,
-            "title-len": 50
+            "title-len": 40
         },
         "tray": {
             "icon-size": 24,

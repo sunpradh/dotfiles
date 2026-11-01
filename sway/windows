@@ -123,7 +123,7 @@ assign [app_id="org.mozilla.Thunderbird"] $ws9
 
 # Vimwiki
 for_window [app_id="vimwiki"] {
-    move to scratchpad
+    floating enable
     title_format "  %title"
 }
 
