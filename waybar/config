@@ -3,7 +3,7 @@
         "name": "bottom-bar",
         "layer": "top",
         "position": "bottom",
-        "height": 29,
+        "height": 32,
         "modules-left": [
             "cpu",
             "memory",
@@ -46,14 +46,14 @@
             "format": "<span color='#A0A0A0'>TEMP</span> <b>{temperatureC}</b>"
         },
         "mpris": {
-            "format": "{status_icon}  <span text_transform='uppercase'>{title}</span>",
+            "format": "<span text_transform='uppercase'><span color='#A0A0A0'>{player}</span> <b>{status}</b></span>",
             "status-icons": {
                 "playing": "",
                 "paused":  "",
                 "stopped": "",
             },
             "tooltip": true,
-            "tooltip-format": "[{player}] {dynamic}",
+            "tooltip-format": "{dynamic}",
             "dynamic-len": 60,
             "title-len": 40
         },
@@ -126,7 +126,7 @@
         "name": "top-bar",
         "layer": "top",
         "position": "top",
-        "height": 29,
+        "height": 32,
         "modules-left": [
             "sway/workspaces"
         ],
